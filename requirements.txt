@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+langchain-ollama
+langchain
+langgraph
+langchain-community
+langchain-huggingface
+faiss-cpu
+pypdf
+sentence-transformers
+
+
+
+pip install -r requirements.txt
